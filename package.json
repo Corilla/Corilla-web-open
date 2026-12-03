@@ -9,16 +9,19 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.4",
-    "@astrojs/vercel": "^11.0.21",
+    "@astrojs/sitemap": "^3.7.7",
+    "@astrojs/vercel": "^11.0.22",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.4.11",
+    "astro": "^7.4.14",
     "tailwindcss": "^4.3.5"
   },
   "overrides": {
     "path-to-regexp": "^6.3.0",
     "@vercel/nft": {
-      "glob": "^14.0.4"
+      "glob": "^14.0.7",
+      "@mapbox/node-pre-gyp": {
+        "tar": "^8.0.5"
+      }
     }
   }
 }
